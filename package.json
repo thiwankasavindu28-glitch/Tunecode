@@ -1,0 +1,12 @@
+{
+  "name": "isrc-copy",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Find a song's ISRC on Spotify and copy it as isrc:XXXXXXXXXXXX for Instagram music search.",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
