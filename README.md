@@ -1,11 +1,11 @@
-# ISRC Copy
+# Tunecode
 
 A mobile-first web app for people in Sri Lanka. Search for a song or paste a Spotify track link, then tap **Copy** to get its ISRC in the exact format Instagram's music search needs, for example `isrc:USUM71703861`.
 
 ## File structure
 
 ```
-isrc-copy/
+tunecode/
 ├── public/               # Static frontend (no build step)
 │   ├── index.html        # Page, hero and result card <template>
 │   ├── styles.css        # Dark music-app theme (green accent) + light mode
@@ -27,7 +27,7 @@ You need Node.js 18.17 or newer. The project has no npm dependencies.
 > In 2026, Development Mode apps need the **app owner to have an active Spotify Premium subscription**. New apps can get at most 10 search results per request. This app asks for 10 and shows 5.
 
 1. Go to <https://developer.spotify.com/dashboard>, log in, and accept the terms.
-2. Click **Create app**. Name: `ISRC Copy`. Redirect URI: `http://127.0.0.1:3000/callback` (required by the form, but this app doesn't use it). Tick **Web API**. Save.
+2. Click **Create app**. Name: `Tunecode`. Redirect URI: `http://127.0.0.1:3000/callback` (required by the form, but this app doesn't use it). Tick **Web API**. Save.
 3. Open **Settings** and copy the **Client ID** and **Client secret**.
 
 Visitors never log in with Spotify, so the "5 users" limit doesn't apply to them.

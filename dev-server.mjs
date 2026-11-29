@@ -65,7 +65,7 @@ const server = createServer(async (req, res) => {
 
 const port = Number(process.env.PORT) || 3000;
 server.listen(port, '127.0.0.1', () => {
-  console.log(`ISRC Copy running at http://127.0.0.1:${port}`);
+  console.log(`Tunecode running at http://127.0.0.1:${port}`);
   if (!process.env.SPOTIFY_CLIENT_ID || !process.env.SPOTIFY_CLIENT_SECRET) {
     console.warn('⚠  SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET missing. Copy .env.example to .env and fill them in.');
   }

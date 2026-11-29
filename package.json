@@ -1,5 +1,5 @@
 {
-  "name": "isrc-copy",
+  "name": "tunecode",
   "version": "1.1.0",
   "private": true,
   "description": "Find a song's ISRC on Spotify and copy it as isrc:XXXXXXXXXXXX for Instagram music search.",

@@ -5,7 +5,7 @@
 
 export const STRINGS = {
   en: {
-    app_name: 'ISRC Copy',
+    app_name: 'Tunecode',
     eyebrow: 'Instagram music · Sri Lanka',
     hero_1: 'Find the song.',
     hero_2: 'Copy the code.',
@@ -66,7 +66,7 @@ export const STRINGS = {
     label_explicit: 'E',
 
     attribution: 'Song data and cover art provided by Spotify.',
-    disclaimer: 'ISRC Copy is not affiliated with Spotify or Instagram.',
+    disclaimer: 'Tunecode is not affiliated with Spotify or Instagram.',
   },
   si: {
     // සිංහල — add translations here, using the same keys as `en`.
@@ -80,8 +80,8 @@ function detectLanguage() {
   const fromUrl = new URLSearchParams(location.search).get('lang');
   let saved = null;
   try {
-    if (fromUrl && STRINGS[fromUrl]) localStorage.setItem('isrc-copy-lang', fromUrl);
-    saved = localStorage.getItem('isrc-copy-lang');
+    if (fromUrl && STRINGS[fromUrl]) localStorage.setItem('tunecode-lang', fromUrl);
+    saved = localStorage.getItem('tunecode-lang');
   } catch { /* storage blocked: ignore */ }
   const choice = fromUrl || saved || 'en';
   return STRINGS[choice] ? choice : 'en';
